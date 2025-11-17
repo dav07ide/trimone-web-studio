@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trimone Web Studio</title>
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="1.css">
+
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <div class="logo">
+        <span class="logo-mark">T</span>
+        <span class="logo-text">Trimone Web Studio</span>
+      </div>
+
+      <nav class="main-nav">
+        <a href="#servizi">Servizi</a>
+        <a href="#processo">Metodo</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#about">Chi sono</a>
+        <a href="#contatti" class="nav-cta">Contatti</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="hero-gradient"></div>
+    <div class="container hero-content">
+      <div class="hero-text">
+        <p class="hero-kicker">Web Design & Sviluppo Front-End</p>
+        <h1 class="hero-title">
+          Siti <span>ultra moderni</span> che
+          trasformano visitatori in clienti.
+        </h1>
+        <p class="hero-subtitle">
+          Progetto e sviluppo siti veloci, puliti e credibili per aziende e professionisti
+          che vogliono un’immagine digitale all’altezza del proprio brand.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#contatti" class="btn btn-primary">Richiedi un preventivo</a>
+          <a href="#portfolio" class="btn btn-ghost">Vedi progetti</a>
+        </div>
+
+        <div class="hero-meta">
+          <span>⚡ Performance ottimizzate</span>
+          <span>📱 Mobile first</span>
+          <span>🛡️ Sicurezza & aggiornamenti</span>
+        </div>
+      </div>
+
+      <div class="hero-preview">
+        <div class="preview-card" data-animate="float">
+          <div class="preview-header">
+            <span class="pill pill-green">Online</span>
+            <span class="pill pill-dark">2025 Ready</span>
+          </div>
+          <div class="preview-body">
+            <div class="preview-line wide"></div>
+            <div class="preview-line"></div>
+            <div class="preview-line short"></div>
+          </div>
+          <div class="preview-footer">
+            <span class="pill pill-blue">Core Web Vitals</span>
+            <span class="pill pill-outline">UX curata</span>
+          </div>
+        </div>
+
+        <div class="preview-stats">
+          <div class="stat" data-animate="card">
+            <span class="stat-label">Tempo medio pagina</span>
+            <span class="stat-value">+42%</span>
+            <span class="stat-desc">Maggiore coinvolgimento rispetto al sito precedente.</span>
+          </div>
+          <div class="stat" data-animate="card">
+            <span class="stat-label">Richieste contatto</span>
+            <span class="stat-value">+65%</span>
+            <span class="stat-desc">Form ottimizzati per conversioni reali.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVIZI -->
+  <section class="section" id="servizi">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-kicker">Servizi</p>
+        <h2>Soluzioni pensate per business seri.</h2>
+        <p class="section-subtitle">
+          Dalla prima bozza al lancio online: curo ogni step per consegnarti un sito che
+          lavori per te ogni giorno.
+        </p>
+      </div>
+
+      <div class="grid-3">
+        <article class="service-card" data-animate="up">
+          <div class="service-icon">🏢</div>
+          <h3>Siti Aziendali</h3>
+          <p>
+            Siti istituzionali puliti e professionali, facili da navigare, veloci 
+            da caricare e ottimizzati per farti percepire come un riferimento nel tuo settore.
+          </p>
+          <ul class="service-list">
+            <li>Struttura chiara e focalizzata</li>
+            <li>Versione mobile curata</li>
+            <li>Integrazione con form e CRM</li>
+          </ul>
+        </article>
+
+        <article class="service-card" data-animate="up">
+          <div class="service-icon">🎯</div>
+          <h3>Restyling Professionale</h3>
+          <p>
+            Prendo il tuo sito attuale, analizzo cosa non funziona e lo trasformo
+            in un'esperienza moderna, credibile e orientata alle conversioni.
+          </p>
+          <ul class="service-list">
+            <li>Analisi UX/UI del sito esistente</li>
+            <li>Nuovo design e copy mirato</li>
+            <li>Migrazione contenuti senza stress</li>
+          </ul>
+        </article>
+
+        <article class="service-card" data-animate="up">
+          <div class="service-icon">⚙️</div>
+          <h3>WordPress Premium</h3>
+          <p>
+            Installazione, personalizzazione e manutenzione di siti WordPress
+            sicuri, aggiornati e facili da gestire anche in autonomia.
+          </p>
+          <ul class="service-list">
+            <li>Theme development personalizzato</li>
+            <li>Plugin essenziali selezionati</li>
+            <li>Backup e sicurezza configurati</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESSO -->
+  <section class="section section-alt" id="processo">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-kicker">Metodo</p>
+        <h2>Un processo chiaro dalla prima call al go-live.</h2>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item" data-animate="line">
+          <span class="timeline-step">01</span>
+          <h3>Analisi & Strategia</h3>
+          <p>
+            Capisco il tuo business, il target e gli obiettivi. Definiamo insieme
+            cosa deve fare il sito, non solo come deve apparire.
+          </p>
+        </div>
+        <div class="timeline-item" data-animate="line">
+          <span class="timeline-step">02</span>
+          <h3>Design & Prototipo</h3>
+          <p>
+            Creo wireframe e layout ad alta fedeltà. Ti mostro l'esperienza completa
+            prima di scrivere una riga di codice.
+          </p>
+        </div>
+        <div class="timeline-item" data-animate="line">
+          <span class="timeline-step">03</span>
+          <h3>Sviluppo & Ottimizzazione</h3>
+          <p>
+            Sviluppo il sito in modo pulito, responsive e ottimizzato per performance
+            e SEO tecnica di base.
+          </p>
+        </div>
+        <div class="timeline-item" data-animate="line">
+          <span class="timeline-step">04</span>
+          <h3>Lancio & Supporto</h3>
+          <p>
+            Mi occupo della messa online, della configurazione dell’hosting
+            e ti affianco nei primi mesi con supporto dedicato.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section class="section" id="portfolio">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-kicker">Portfolio</p>
+        <h2>Alcuni progetti che raccontano il mio lavoro.</h2>
+      </div>
+
+      <div class="portfolio-grid">
+        <article class="project-card" data-animate="fade">
+          <div class="project-thumb project-1"></div>
+          <div class="project-body">
+            <h3>Studio Legale Milano</h3>
+            <p>
+              Sito istituzionale minimal, tono autorevole e form contatti 
+              ottimizzato per richieste qualificate.
+            </p>
+            <span class="project-tag">Restyling completo</span>
+          </div>
+        </article>
+
+        <article class="project-card" data-animate="fade">
+          <div class="project-thumb project-2"></div>
+          <div class="project-body">
+            <h3>Palestra Boutique</h3>
+            <p>
+              Landing page ad alto impatto visivo con focus su corsi, orari
+              e prenotazione prove gratuite.
+            </p>
+            <span class="project-tag">Design & sviluppo</span>
+          </div>
+        </article>
+
+        <article class="project-card" data-animate="fade">
+          <div class="project-thumb project-3"></div>
+          <div class="project-body">
+            <h3>Agenzia Immobiliare</h3>
+            <p>
+              Listing dinamici, filtri semplici e schede immobili chiare
+              per aumentare contatti davvero interessati.
+            </p>
+            <span class="project-tag">UX & front-end</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section section-alt" id="about">
+    <div class="container about-layout">
+      <div class="about-main" data-animate="up">
+        <p class="section-kicker">Chi sono</p>
+        <h2>Dietro al codice c’è una testa che pensa al tuo business.</h2>
+        <p>
+          Sono Trimone, Web Designer e Front-End Developer. Lavoro con aziende e
+          professionisti che vogliono un sito che non sia solo “bello”, ma che
+          comunichi in modo chiaro, moderno e coerente con il brand.
+        </p>
+        <p>
+          Mi concentro su pochi progetti alla volta per seguire personalmente
+          ogni dettaglio: dall’architettura delle pagine alla micro-animazione
+          che rende l’esperienza fluida e memorabile.
+        </p>
+        <ul class="about-list">
+          <li>🔍 Focus su strategia prima del design</li>
+          <li>🧩 Codice pulito e facilmente mantenibile</li>
+          <li>🤝 Comunicazione diretta, senza tecnicismi inutili</li>
+        </ul>
+      </div>
+
+      <aside class="about-side" data-animate="card">
+        <h3>Punti chiave del mio approccio</h3>
+        <ul class="badge-list">
+          <li>UX & UI orientata ai risultati</li>
+          <li>Stack moderno (HTML, CSS, JS, WordPress)</li>
+          <li>Performance & SEO tecnica di base</li>
+          <li>Supporto nel tempo, non solo al lancio</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- CONTATTI -->
+  <section class="section" id="contatti">
+    <div class="container contact-layout">
+      <div class="contact-text" data-animate="up">
+        <p class="section-kicker">Contatti</p>
+        <h2>Parliamo del tuo prossimo sito.</h2>
+        <p>
+          Raccontami chi sei, cosa fai e perché il tuo sito attuale non ti convince.
+          Ti rispondo con una proposta chiara, senza giri di parole.
+        </p>
+        <p class="contact-meta">
+          Tempo medio di risposta: <strong>entro 24 ore</strong> nei giorni feriali.
+        </p>
+      </div>
+
+      <form class="contact-form" data-animate="up">
+        <div class="form-row">
+          <input type="text" name="nome" placeholder="Nome e cognome">
+          <input type="email" name="email" placeholder="Email aziendale">
+        </div>
+        <div class="form-row">
+          <input type="text" name="azienda" placeholder="Nome azienda">
+          <input type="text" name="budget" placeholder="Budget indicativo (opzionale)">
+        </div>
+        <textarea name="messaggio" rows="4" placeholder="Parlami del progetto, del sito attuale e degli obiettivi."></textarea>
+        <button type="submit" class="btn btn-primary full-width">
+          Invia richiesta
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-layout">
+      <span>© 2025 Trimone Web Studio — Tutti i diritti riservati</span>
+      <span class="footer-links">
+        <a href="#top">Torna su</a>
+        <a href="#servizi">Servizi</a>
+        <a href="#contatti">Contatti</a>
+      </span>
+    </div>
+  </footer>
+
+  <!-- JS -->
+  <script src="1.js"></script>
+</body>
+</html>
